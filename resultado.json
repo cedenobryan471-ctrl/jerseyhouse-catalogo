@@ -1,13 +1,13 @@
 {
-  "products": 27088,
+  "products": 27092,
   "sources": [
     {
       "source": 1,
       "group": "catalog",
       "added": 0,
-      "duplicates": 8,
-      "unrecognized": 0,
-      "photo_rejected": 0,
+      "duplicates": 6,
+      "unrecognized": 1,
+      "photo_rejected": 1,
       "read_errors": 144,
       "albums_checked": 8,
       "listing_pages_checked": 8,
@@ -15,7 +15,7 @@
       "error_types": {
         "fetch": 144
       },
-      "albums_discovered": 529
+      "albums_discovered": 534
     },
     {
       "source": 2,
@@ -47,7 +47,7 @@
       "error_types": {
         "fetch": 127
       },
-      "albums_discovered": 613
+      "albums_discovered": 615
     },
     {
       "source": 4,
@@ -79,23 +79,23 @@
       "error_types": {
         "fetch": 136
       },
-      "albums_discovered": 312
+      "albums_discovered": 313
     },
     {
       "source": 6,
       "group": "catalog",
       "added": 0,
       "duplicates": 0,
-      "unrecognized": 8,
+      "unrecognized": 0,
       "photo_rejected": 0,
-      "read_errors": 131,
-      "albums_checked": 8,
-      "listing_pages_checked": 8,
-      "status": "readable_partial",
+      "read_errors": 1,
+      "albums_checked": 0,
+      "listing_pages_checked": 0,
+      "status": "read_failed",
       "error_types": {
-        "fetch": 131
+        "fetch": 1
       },
-      "albums_discovered": 547
+      "albums_discovered": 0
     },
     {
       "source": 7,
@@ -104,47 +104,47 @@
       "duplicates": 0,
       "unrecognized": 8,
       "photo_rejected": 0,
-      "read_errors": 124,
+      "read_errors": 123,
       "albums_checked": 8,
-      "listing_pages_checked": 8,
+      "listing_pages_checked": 7,
       "status": "readable_partial",
       "error_types": {
-        "fetch": 124
+        "fetch": 123
       },
-      "albums_discovered": 467
+      "albums_discovered": 370
     }
   ],
   "added": 0,
   "footwear_products": 6064,
   "privacy": {
-    "removed": 20,
+    "removed": 4,
     "remaining": 0
   },
   "organization": {
     "moved_from_others": {},
     "review": 167,
     "sections_visible": {
-      "ropa-casual": 2686,
+      "ropa-casual": 2690,
       "accesorios": 38,
       "calzado": 2733,
-      "selecciones": 3153,
-      "futbol": 10973,
+      "selecciones": 3149,
+      "futbol": 10965,
       "nhl": 59,
       "nfl": 206,
       "formula-1": 351,
       "nba": 1106
     },
     "categories_visible": {
-      "shorts": 799,
-      "camisetas": 11155,
+      "chaquetas": 1270,
+      "shorts": 800,
+      "buzos": 492,
+      "camisetas": 11143,
       "conjuntos": 4821,
-      "chaquetas": 1268,
-      "buzos": 491,
       "accesorios": 38,
       "calzado": 2733
     },
     "sections_total": {
-      "ropa-casual": 2858,
+      "ropa-casual": 2862,
       "revision": 167,
       "accesorios": 39,
       "calzado": 6064,
@@ -156,12 +156,12 @@
       "nba": 1139
     },
     "categories_total": {
-      "shorts": 843,
+      "chaquetas": 1386,
+      "shorts": 844,
+      "buzos": 557,
       "pantalones": 78,
       "camisetas": 13072,
       "conjuntos": 4963,
-      "chaquetas": 1384,
-      "buzos": 556,
       "accesorios": 39,
       "calzado": 6064,
       "faldas": 10,
