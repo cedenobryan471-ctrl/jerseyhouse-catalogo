@@ -152,7 +152,7 @@ def main():
             keys = save(ident, data['images'], selected, extras)
             items.insert(0, {'id': ident, 'slug': ident, 'title': data['title'], 'brand': 'Otras marcas',
                 'categorySlug': cat, 'category': CATS[cat], 'sizes': data['sizes'], 'audiences': ['mujer'] if data['women'] else ['hombre'],
-                'colors': data['colors'], 'price': None, 'status': 'active', 'cover': f'{ident}.webp', 'sectionSlug': 'gym', 'gallery': keys})
+                'colors': data['colors'], 'price': None, 'status': 'active', 'cover': f'{ident}.webp', 'sectionSlug': 'gym', 'gym': True, 'gallery': keys})
             size_now += (Path('images') / f'{ident}.webp').stat().st_size
             seen.add(k)
         report['added'] += 1

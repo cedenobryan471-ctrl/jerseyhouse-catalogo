@@ -56,6 +56,7 @@ def classify(title, previous='', team=None):
     return None
 
 def section(p):
+    if p.get('gym'):return 'gym'  # ropa deportiva / gym: sección propia
     if p['categorySlug']=='calzado':return 'calzado'
     if p['categorySlug']=='accesorios':return 'accesorios'
     if p.get('team') and p.get('league'):return SPECIAL.get(p['league'],'futbol')
