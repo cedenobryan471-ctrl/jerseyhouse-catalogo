@@ -1,8 +1,10 @@
 {
- "added": 0,
- "by_category": {},
+ "added": 1,
+ "by_category": {
+  "conjuntos": 1
+ },
  "skipped": {},
- "albums": 486,
+ "albums": 2102,
  "remaining": 0,
  "status": "ok"
 }
