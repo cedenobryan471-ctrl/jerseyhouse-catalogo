@@ -18,6 +18,11 @@ jobs:
           FUENTE_NUEVA: ${{ secrets.FUENTE_NUEVA }}
           FUENTE_NUEVA_2: ${{ secrets.FUENTE_NUEVA_2 }}
           FUENTE_CALZADO: ${{ secrets.FUENTE_CALZADO }}
+          FUENTE_RETRO: ${{ secrets.FUENTE_RETRO }}
+          FUENTE_A: ${{ secrets.FUENTE_A }}
+          FUENTE_B: ${{ secrets.FUENTE_B }}
+          FUENTE_C: ${{ secrets.FUENTE_C }}
+          FUENTE_D: ${{ secrets.FUENTE_D }}
           HASHES: ${{ inputs.hashes }}
         run: |
           python scripts/check_known.py > known-result.json

@@ -11,7 +11,7 @@ def owner(u):
     return h.split('.')[0]
 def hs(x): return hashlib.sha256(x.encode()).hexdigest()[:12]
 found={}
-for name in ['CATALOG_CONFIG','SOURCES_CONFIG','FOOTWEAR_SOURCES_CONFIG','FUENTE_NUEVA','FUENTE_NUEVA_2','FUENTE_CALZADO']:
+for name in ['CATALOG_CONFIG','SOURCES_CONFIG','FOOTWEAR_SOURCES_CONFIG','FUENTE_NUEVA','FUENTE_NUEVA_2','FUENTE_CALZADO','FUENTE_RETRO','FUENTE_A','FUENTE_B','FUENTE_C','FUENTE_D']:
     v=os.environ.get(name,'') or ''
     for u in re.findall(r'(?:https?://)?[\w.-]+\.yupoo\.com[^\s"\']*', v):
         o=owner(u)
