@@ -2,23 +2,23 @@
  "sources": [
   {
    "source": 1,
-   "added": 64,
+   "added": 81,
    "skipped": {
-    "photos_rejected": 2,
-    "duplicate_photo": 6
+    "duplicate_photo": 18,
+    "photos_rejected": 1
    },
    "pages": [
-    505,
-    505
+    529,
+    529
    ],
-   "pending_before": 72,
+   "pending_before": 210,
    "kind": "album",
-   "pending_after": 0,
+   "pending_after": 110,
    "status": "ok"
   }
  ],
- "added": 64,
- "remaining": 0,
- "footwear_products": 6128,
- "size_bytes": 673913364
+ "added": 81,
+ "remaining": 110,
+ "footwear_products": 6209,
+ "size_bytes": 675460088
 }
