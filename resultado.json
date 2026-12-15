@@ -1,5 +1,5 @@
 {
-  "products": 27099,
+  "products": 27164,
   "sources": [
     {
       "source": 1,
@@ -47,7 +47,7 @@
       "error_types": {
         "fetch": 127
       },
-      "albums_discovered": 618
+      "albums_discovered": 630
     },
     {
       "source": 4,
@@ -79,7 +79,7 @@
       "error_types": {
         "fetch": 137
       },
-      "albums_discovered": 323
+      "albums_discovered": 319
     },
     {
       "source": 6,
@@ -115,7 +115,7 @@
     }
   ],
   "added": 0,
-  "footwear_products": 6064,
+  "footwear_products": 6128,
   "privacy": {
     "removed": 0,
     "remaining": 0
@@ -124,30 +124,30 @@
     "moved_from_others": {},
     "review": 167,
     "sections_visible": {
-      "ropa-casual": 2584,
+      "ropa-casual": 2585,
+      "calzado": 2796,
       "accesorios": 38,
-      "calzado": 2732,
       "selecciones": 3148,
-      "futbol": 10964,
+      "futbol": 10961,
       "nhl": 59,
       "nfl": 206,
       "formula-1": 351,
       "nba": 1106
     },
     "categories_visible": {
-      "conjuntos": 4809,
+      "conjuntos": 4810,
+      "calzado": 2796,
       "chaquetas": 1260,
       "buzos": 493,
       "shorts": 756,
-      "camisetas": 11100,
-      "accesorios": 38,
-      "calzado": 2732
+      "camisetas": 11097,
+      "accesorios": 38
     },
     "sections_total": {
-      "ropa-casual": 2869,
+      "ropa-casual": 2870,
+      "calzado": 6128,
       "revision": 167,
       "accesorios": 39,
-      "calzado": 6064,
       "selecciones": 3506,
       "futbol": 12668,
       "nhl": 71,
@@ -156,14 +156,14 @@
       "nba": 1139
     },
     "categories_total": {
-      "conjuntos": 4965,
+      "conjuntos": 4966,
+      "calzado": 6128,
       "chaquetas": 1390,
       "buzos": 558,
       "shorts": 844,
       "pantalones": 78,
       "camisetas": 13072,
       "accesorios": 39,
-      "calzado": 6064,
       "faldas": 10,
       "bolsos": 14,
       "ropa-hombre": 24,
@@ -171,16 +171,16 @@
     }
   },
   "examples": [
-    "Asics Court FF 3 NOVAK",
-    "Asics Court FF 3 NOVAK",
-    "Asics Court FF 3 NOVAK",
-    "Asics Court FF 3 NOVAK",
-    "Asics Court FF 3 NOVAK",
-    "Nike Gato",
-    "Asics Court FF 3 NOVAK",
-    "Nike Gato",
-    "Nike Gato",
-    "Asics Court FF 3 NOVAK"
+    "Nike Tiempo Streetgato",
+    "Louis Vuitton Trainer",
+    "Gucci Rhyton",
+    "Golden Goose Ball Star",
+    "Nike Tiempo Streetgato",
+    "Gucci Rhyton",
+    "Nike Tiempo Streetgato",
+    "Louis Vuitton Trainer",
+    "Gucci Screener",
+    "Gucci Rhyton"
   ],
   "photo_screening": {
     "screened": 0,
