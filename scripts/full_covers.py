@@ -39,7 +39,9 @@ items = json.loads(Path('catalog.json').read_text()); extras = Path('gallery-ext
 manual = set(json.loads(Path('portadas.json').read_text())) if Path('portadas.json').exists() else set()
 # Nunca se tocan las portadas que Bryan eligió a mano.
 SCOPE = os.environ.get('SCOPE', 'casual')
-if SCOPE == 'gym':
+if SCOPE == 'season':  # camisetas de temporada nuevas (desde FIRST_ID)
+    todo = [p for p in items if p.get('team') and int(p['id']) >= int(os.environ.get('FIRST_ID', '0')) and p.get('cover') and p.get('status') != 'hidden' and p['id'] not in manual]
+elif SCOPE == 'gym':
     todo = [p for p in items if p.get('sectionSlug') == 'gym' and p.get('cover') and p.get('status') != 'hidden' and p['id'] not in manual]
 elif SCOPE == 'training':  # ropa de entrenamiento nueva (desde el id 23227)
     todo = [p for p in items if p.get('version') == 'entrenamiento' and int(p['id']) >= int(os.environ.get('FIRST_ID', '23227')) and p.get('cover') and p.get('status') != 'hidden' and p['id'] not in manual]
@@ -54,7 +56,7 @@ seen = {}
 for pid, hs in hashes.items():
     for h in set(x for x in hs if x):
         seen.setdefault(h, set()).add(pid)
-if SCOPE in ('training', 'retro', 'gym'):
+if SCOPE in ('training', 'retro', 'gym', 'season'):
     # Rápido: primero solo la portada (en grupos); la galería solo si la portada parece un acercamiento.
     ids = list(files); cover_sc = {}
     for i in range(0, len(ids), 32):

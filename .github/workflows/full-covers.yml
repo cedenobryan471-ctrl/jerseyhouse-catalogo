@@ -8,7 +8,7 @@ on:
         default: false
       scope:
         type: choice
-        options: [casual, retro, training, gym]
+        options: [casual, retro, training, gym, season]
         default: casual
       first_id:
         type: string
