@@ -1,13 +1,14 @@
 {
- "added": 24,
+ "added": 47,
  "skipped": {
-  "ya_en_tienda": 61,
-  "no_reconocido": 35
+  "ya_en_tienda": 57,
+  "no_reconocido": 14,
+  "fotos_con_chino": 2
  },
  "by_category": {
-  "camisetas": 24
+  "camisetas": 47
  },
- "remaining": 1789,
+ "remaining": 1669,
  "albums": [
   308,
   2196
