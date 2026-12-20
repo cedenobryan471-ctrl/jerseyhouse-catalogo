@@ -1,0 +1,16 @@
+{
+ "added": 11,
+ "skipped": {
+  "ya_en_tienda": 8,
+  "no_reconocido": 1
+ },
+ "by_category": {
+  "camisetas": 11
+ },
+ "remaining": 0,
+ "albums": [
+  308,
+  2196
+ ],
+ "status": "ok"
+}
