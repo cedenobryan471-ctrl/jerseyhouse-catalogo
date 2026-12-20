@@ -1,15 +1,14 @@
 {
- "added": 12,
+ "added": 1,
  "skipped": {
-  "ya_en_tienda": 42,
-  "no_reconocido": 3,
-  "error_HTTPError": 63
+  "ya_en_tienda": 47,
+  "fotos_con_chino": 1,
+  "error_HTTPError": 71
  },
  "by_category": {
-  "camisetas": 6,
-  "chaquetas": 6
+  "camisetas": 1
  },
- "remaining": 435,
+ "remaining": 378,
  "albums": [
   308,
   2196
