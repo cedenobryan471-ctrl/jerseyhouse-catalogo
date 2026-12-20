@@ -1,12 +1,12 @@
 {
  "added": 0,
  "skipped": {
-  "ya_en_tienda": 16,
-  "no_reconocido": 32,
-  "error_HTTPError": 72
+  "no_reconocido": 111,
+  "ya_en_tienda": 3,
+  "error_HTTPError": 6
  },
  "by_category": {},
- "remaining": 831,
+ "remaining": 783,
  "albums": [
   308,
   2196
