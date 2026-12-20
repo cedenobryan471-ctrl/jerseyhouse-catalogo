@@ -1,14 +1,13 @@
 {
- "added": 23,
+ "added": 46,
  "skipped": {
-  "ya_en_tienda": 78,
-  "no_reconocido": 18,
-  "error_HTTPError": 1
+  "ya_en_tienda": 57,
+  "no_reconocido": 17
  },
  "by_category": {
-  "camisetas": 23
+  "camisetas": 46
  },
- "remaining": 1189,
+ "remaining": 1070,
  "albums": [
   308,
   2196
