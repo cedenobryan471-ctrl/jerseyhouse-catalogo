@@ -1,5 +1,5 @@
 {
-  "products": 27164,
+  "products": 28021,
   "sources": [
     {
       "source": 1,
@@ -115,54 +115,54 @@
     }
   ],
   "added": 0,
-  "footwear_products": 6128,
+  "footwear_products": 6267,
   "privacy": {
-    "removed": 0,
+    "removed": 21,
     "remaining": 0
   },
   "organization": {
     "moved_from_others": {},
     "review": 167,
     "sections_visible": {
-      "ropa-casual": 2585,
-      "calzado": 2796,
+      "futbol": 11428,
+      "selecciones": 3388,
+      "ropa-casual": 2589,
+      "calzado": 2935,
       "accesorios": 38,
-      "selecciones": 3148,
-      "futbol": 10961,
       "nhl": 59,
       "nfl": 206,
       "formula-1": 351,
       "nba": 1106
     },
     "categories_visible": {
-      "conjuntos": 4810,
-      "calzado": 2796,
-      "chaquetas": 1260,
+      "camisetas": 11772,
+      "conjuntos": 4824,
+      "chaquetas": 1282,
+      "calzado": 2935,
       "buzos": 493,
       "shorts": 756,
-      "camisetas": 11097,
       "accesorios": 38
     },
     "sections_total": {
-      "ropa-casual": 2870,
-      "calzado": 6128,
+      "futbol": 13141,
+      "selecciones": 3746,
+      "ropa-casual": 2875,
+      "calzado": 6267,
       "revision": 167,
       "accesorios": 39,
-      "selecciones": 3506,
-      "futbol": 12668,
       "nhl": 71,
       "nfl": 223,
       "formula-1": 353,
       "nba": 1139
     },
     "categories_total": {
-      "conjuntos": 4966,
-      "calzado": 6128,
-      "chaquetas": 1390,
+      "camisetas": 13753,
+      "conjuntos": 4981,
+      "chaquetas": 1412,
+      "calzado": 6267,
       "buzos": 558,
       "shorts": 844,
       "pantalones": 78,
-      "camisetas": 13072,
       "accesorios": 39,
       "faldas": 10,
       "bolsos": 14,
@@ -171,16 +171,16 @@
     }
   },
   "examples": [
-    "Nike Tiempo Streetgato",
-    "Louis Vuitton Trainer",
-    "Gucci Rhyton",
-    "Golden Goose Ball Star",
-    "Nike Tiempo Streetgato",
-    "Gucci Rhyton",
-    "Nike Tiempo Streetgato",
-    "Louis Vuitton Trainer",
-    "Gucci Screener",
-    "Gucci Rhyton"
+    "On Running Cloud",
+    "Balenciaga Track",
+    "Balenciaga Runner Graffiti",
+    "Balenciaga 6XL",
+    "alo3",
+    "Balenciaga 3XL Extreme Lace",
+    "New Balance 740",
+    "Balenciaga Runner Graffiti",
+    "Balenciaga Hamptons Worn-Out",
+    "Balenciaga Runner"
   ],
   "photo_screening": {
     "screened": 0,
