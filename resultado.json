@@ -1,5 +1,5 @@
 {
-  "products": 28021,
+  "products": 28037,
   "sources": [
     {
       "source": 1,
@@ -15,7 +15,7 @@
       "error_types": {
         "fetch": 144
       },
-      "albums_discovered": 534
+      "albums_discovered": 584
     },
     {
       "source": 2,
@@ -31,7 +31,7 @@
       "error_types": {
         "fetch": 144
       },
-      "albums_discovered": 458
+      "albums_discovered": 585
     },
     {
       "source": 3,
@@ -40,14 +40,14 @@
       "duplicates": 0,
       "unrecognized": 0,
       "photo_rejected": 0,
-      "read_errors": 127,
+      "read_errors": 122,
       "albums_checked": 8,
       "listing_pages_checked": 8,
       "status": "readable_partial",
       "error_types": {
-        "fetch": 127
+        "fetch": 122
       },
-      "albums_discovered": 630
+      "albums_discovered": 789
     },
     {
       "source": 4,
@@ -63,7 +63,7 @@
       "error_types": {
         "fetch": 144
       },
-      "albums_discovered": 574
+      "albums_discovered": 608
     },
     {
       "source": 5,
@@ -72,14 +72,14 @@
       "duplicates": 0,
       "unrecognized": 8,
       "photo_rejected": 0,
-      "read_errors": 137,
+      "read_errors": 141,
       "albums_checked": 8,
       "listing_pages_checked": 8,
       "status": "readable_partial",
       "error_types": {
-        "fetch": 137
+        "fetch": 141
       },
-      "albums_discovered": 319
+      "albums_discovered": 630
     },
     {
       "source": 6,
@@ -88,14 +88,14 @@
       "duplicates": 0,
       "unrecognized": 8,
       "photo_rejected": 0,
-      "read_errors": 131,
+      "read_errors": 132,
       "albums_checked": 8,
       "listing_pages_checked": 8,
       "status": "readable_partial",
       "error_types": {
-        "fetch": 131
+        "fetch": 132
       },
-      "albums_discovered": 547
+      "albums_discovered": 637
     },
     {
       "source": 7,
@@ -104,30 +104,30 @@
       "duplicates": 0,
       "unrecognized": 8,
       "photo_rejected": 0,
-      "read_errors": 124,
+      "read_errors": 120,
       "albums_checked": 8,
       "listing_pages_checked": 8,
       "status": "readable_partial",
       "error_types": {
-        "fetch": 124
+        "fetch": 120
       },
       "albums_discovered": 467
     }
   ],
   "added": 0,
-  "footwear_products": 6267,
+  "footwear_products": 6279,
   "privacy": {
-    "removed": 21,
+    "removed": 16,
     "remaining": 0
   },
   "organization": {
     "moved_from_others": {},
     "review": 167,
     "sections_visible": {
-      "futbol": 11428,
+      "ropa-casual": 2593,
+      "calzado": 2947,
+      "futbol": 11426,
       "selecciones": 3388,
-      "ropa-casual": 2589,
-      "calzado": 2935,
       "accesorios": 38,
       "nhl": 59,
       "nfl": 206,
@@ -135,19 +135,19 @@
       "nba": 1106
     },
     "categories_visible": {
-      "camisetas": 11772,
+      "shorts": 758,
+      "chaquetas": 1283,
+      "buzos": 494,
+      "calzado": 2947,
+      "camisetas": 11770,
       "conjuntos": 4824,
-      "chaquetas": 1282,
-      "calzado": 2935,
-      "buzos": 493,
-      "shorts": 756,
       "accesorios": 38
     },
     "sections_total": {
+      "ropa-casual": 2879,
+      "calzado": 6279,
       "futbol": 13141,
       "selecciones": 3746,
-      "ropa-casual": 2875,
-      "calzado": 6267,
       "revision": 167,
       "accesorios": 39,
       "nhl": 71,
@@ -156,12 +156,12 @@
       "nba": 1139
     },
     "categories_total": {
+      "shorts": 846,
+      "chaquetas": 1413,
+      "buzos": 559,
+      "calzado": 6279,
       "camisetas": 13753,
       "conjuntos": 4981,
-      "chaquetas": 1412,
-      "calzado": 6267,
-      "buzos": 558,
-      "shorts": 844,
       "pantalones": 78,
       "accesorios": 39,
       "faldas": 10,
@@ -171,16 +171,16 @@
     }
   },
   "examples": [
-    "On Running Cloud",
     "Balenciaga Track",
     "Balenciaga Runner Graffiti",
-    "Balenciaga 6XL",
+    "alo2",
     "alo3",
     "Balenciaga 3XL Extreme Lace",
     "New Balance 740",
-    "Balenciaga Runner Graffiti",
-    "Balenciaga Hamptons Worn-Out",
-    "Balenciaga Runner"
+    "Arcteryx KONSEAL GTX",
+    "Arcteryx KONSEAL GTX",
+    "Arcteryx KONSEAL GTX",
+    "Arcteryx KONSEAL GTX"
   ],
   "photo_screening": {
     "screened": 0,
