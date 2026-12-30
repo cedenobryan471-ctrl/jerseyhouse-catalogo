@@ -1,8 +1,13 @@
 {
- "added": 0,
- "by_category": {},
+ "added": 18,
+ "by_category": {
+  "buzos": 3,
+  "chaquetas": 10,
+  "conjuntos": 4,
+  "pantalones": 1
+ },
  "skipped": {},
- "albums": 486,
+ "albums": 2112,
  "remaining": 0,
  "status": "ok"
 }
